@@ -1,0 +1,40 @@
+aws_dbt_snowflake_project:
+  outputs:
+    dev:
+      account: PTNBNPX-CR16632
+      database: AIRBNB
+      password: Shreeram@4422211
+      role: ACCOUNTADMIN
+      schema: dbt_schema
+      threads: 1
+      type: snowflake
+      user: PANKAJ4422211
+      warehouse: COMPUTE_WH
+  target: dev
+jaffle_shop:
+  outputs:
+    dev:
+      account: MKKKWXO-CL89860
+      database: JAFFLE_SHOP
+      password: Shreeramhanuman1222
+      role: ACCOUNTADMIN
+      schema: STAGING
+      threads: 4
+      type: snowflake
+      user: PANKAJ4411
+      warehouse: JAFFLE_WH
+  target: dev
+my_dbt_project:
+  outputs:
+    dev:
+      account: MKKKWXO-CL89860
+      client_session_keep_alive: false
+      database: TEST_DB
+      password: Shreeramhanuman1222
+      role: ACCOUNTADMIN
+      schema: DBT_SCHEMA
+      threads: 4
+      type: snowflake
+      user: PANKAJ4411
+      warehouse: COMPUTE_WH
+  target: dev
