@@ -5,7 +5,7 @@ aws_dbt_snowflake_project:
       database: AIRBNB
       password: Shreeram@4422211
       role: ACCOUNTADMIN
-      schema: dbt_schema
+      schema: dbt_schemaa
       threads: 1
       type: snowflake
       user: PANKAJ4422211
